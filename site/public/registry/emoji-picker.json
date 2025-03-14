@@ -1,6 +1,7 @@
 {
   "$schema": "https://ui.shadcn.com/schema/registry-item.json",
   "homepage": "https://frimousse.liveblocks.io/",
+  "author": "Liveblocks (https://liveblocks.io/)",
   "name": "emoji-picker",
   "type": "registry:ui",
   "dependencies": ["frimousse", "lucide-react"],
